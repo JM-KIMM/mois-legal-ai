@@ -1,0 +1,2 @@
+# No-download build: runtime libraries are bundled under .dev-deps/ and vendor/.
+# Optional for BGE vector mode only: sentence-transformers, torch, transformers.
